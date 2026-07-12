@@ -1,0 +1,31 @@
+import {
+  Activity,
+  Bot,
+  Boxes,
+  Coins,
+  FileText,
+  GitBranch,
+  Landmark,
+  LayoutDashboard,
+  Library,
+  PieChart,
+  Settings,
+  ShieldCheck,
+  Wallet,
+} from "lucide-react";
+
+export const NAV_ITEMS = [
+  { href: "/", label: "Dashboard", icon: LayoutDashboard, shortcut: "1" },
+  { href: "/ai", label: "AI Research", icon: Bot, shortcut: "2" },
+  { href: "/protocols", label: "Protocol Explorer", icon: Boxes, shortcut: "3" },
+  { href: "/tokens", label: "Token Explorer", icon: Coins, shortcut: "4" },
+  { href: "/wallets", label: "Wallet Intelligence", icon: Wallet, shortcut: "5" },
+  { href: "/stablecoins", label: "Stablecoins", icon: Landmark, shortcut: "6" },
+  { href: "/lending", label: "Lending Markets", icon: Activity, shortcut: "7" },
+  { href: "/governance", label: "Governance", icon: ShieldCheck, shortcut: "8" },
+  { href: "/github", label: "GitHub Activity", icon: GitBranch, shortcut: "9" },
+  { href: "/papers", label: "Papers", icon: Library, shortcut: "" },
+  { href: "/portfolio", label: "Portfolio", icon: PieChart, shortcut: "" },
+  { href: "/reports", label: "Saved Reports", icon: FileText, shortcut: "" },
+  { href: "/settings", label: "Settings", icon: Settings, shortcut: "" },
+] as const;
